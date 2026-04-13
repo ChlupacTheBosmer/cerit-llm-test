@@ -1,0 +1,21 @@
+# Credentials – never commit
+.env
+
+# Claude Code project data
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Output files
+benchmark_results.json
+
+# OS / editor
+*.log
+.DS_Store
+.idea/
+.vscode/
